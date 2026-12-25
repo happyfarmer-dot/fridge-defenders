@@ -1,1 +1,5 @@
-# fridge-defenders
+# 冰箱保衛戰：午夜大暴走
+
+3D 塔防＋射擊合作遊戲：守住冰箱、佈置砲塔、升級被動技能，撐過 10 波午夜食材大暴走（另有無盡模式）。支援 2–4 人多人連線（五碼房間碼，PeerJS 牽線、點對點直連）。開啟 GitHub Pages 連結即可遊玩，手機建議橫向全螢幕。
+
+註：assets 內 .gz.b64 為模型/貼圖/Three.js 的 gzip+base64 文字版，由 sw.js Service Worker 在瀏覽器端解碼還原。
